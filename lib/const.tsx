@@ -1025,5 +1025,111 @@ export const projects: Project[] = [
     },
     featured: true,
   },
+  {
+    id: 17,
+    title: "De-Foodies City Hub - Food Ordering & Meal Plans",
+    slug: "de-foodies-city-hub",
+    description:
+      "An online ordering experience for a Nigerian food business, with a categorised menu, signature combos, a slide-out cart, and weekly meal plans.",
+    longDescription:
+      "De-Foodies City Hub sells authentic Nigerian food online. The ordering interface leads with signature combos, then lets customers filter the menu by rice, spaghetti, protein, and extras, and build an order in a slide-out cart without losing their place.\n\nBeyond one-off orders, a meal plan flow walks customers through choosing meals per week, a delivery schedule, and the dishes themselves, with a plan summary that shows the total per delivery up front. The platform is in pre-launch, with a coming soon page on its domain until it opens.",
+    image: "/de-foodies-city-hub.png",
+    gallery: [],
+    category: "Food & E-commerce",
+    tags: ["Next.js", "Online Ordering", "Shopping Cart", "Meal Plans"],
+    liveUrl: "https://www.defoodiescityhub.com/",
+    githubUrl: "#", // Placeholder for now
+    challenge:
+      "A food business needs customers to get from craving to order quickly, while also giving regulars a way to plan their meals for the week without ordering from scratch each time.",
+    solution:
+      "Designed an image-led menu with category filters and a slide-out cart for quick orders, alongside a step-by-step meal plan builder with transparent pricing for recurring customers.",
+    results: [
+      { value: "5", label: "MENU CATEGORIES" },
+      { value: "3-Step", label: "MEAL PLAN BUILDER" },
+      { value: "Pre-Launch", label: "CURRENT STATUS" },
+    ],
+    year: "2026",
+    painPoints: [
+      "Slow ordering: customers need to see dishes and prices at a glance, not ask for a menu.",
+      "Repeat effort: regulars have no easy way to arrange meals for the week ahead.",
+      "Unclear totals: plan and delivery costs need to be visible before a customer commits.",
+    ],
+    architectureFeatures: [
+      {
+        title: "Categorised Visual Menu",
+        description:
+          "Signature combos up front with filters for rice, spaghetti, protein, and extras, each item showing its price and preparation time.",
+      },
+      {
+        title: "Slide-Out Cart",
+        description:
+          "Customers add items and review their order in a side panel without leaving the menu.",
+      },
+      {
+        title: "Meal Plan Builder",
+        description:
+          "A guided flow for meals per week, delivery schedule, and dish selection, with a running plan summary.",
+      },
+    ],
+    testimonial: {
+      quote: "",
+      author: "",
+      authorTitle: "",
+    },
+    featured: true,
+  },
+  {
+    id: 18,
+    title: "Seed of Success Foundation - Charity Website",
+    slug: "seed-of-success-foundation",
+    description:
+      "A website for a UK-registered charity building St Perpetua Hospital in Abajah, Imo State, with a construction day counter and clear ways to get involved.",
+    longDescription:
+      "Seed of Success Foundation is a registered charity in England and Wales working to transform healthcare in Abajah and the wider Orlu Province of Imo State, Nigeria, by establishing and supporting St Perpetua Hospital, a new 50-bed facility.\n\nThe site tells that story with a warm editorial design: the need, the link between Orlu and England, the construction timeline, and a counter showing how many days building has been under way since 29 January 2026. Dedicated pages cover the charity, its hospital and medical outreach work, and the ways supporters can pray, give, fundraise, volunteer, or sponsor. The site is in pre-launch, with a coming soon page on its domain until it opens.",
+    image: "/seed-of-success-foundation.png",
+    gallery: [],
+    category: "Non-Profit",
+    tags: ["Next.js", "Charity", "Editorial Design", "Storytelling"],
+    liveUrl: "https://www.seedofsuccessfoundation.com/",
+    githubUrl: "#", // Placeholder for now
+    challenge:
+      "Donors are asked to support a hospital thousands of miles away, so the site has to establish that the charity is legitimate and that the building work is real and progressing.",
+    solution:
+      "Put the charity registration number in the header, led with a photo of the construction site and a day counter, and organised the story, the work, and the ways to help into clear, separate pages.",
+    results: [
+      { value: "50-Bed", label: "HOSPITAL PROJECT" },
+      { value: "6 Ways", label: "TO GET INVOLVED" },
+      { value: "Pre-Launch", label: "CURRENT STATUS" },
+    ],
+    year: "2026",
+    painPoints: [
+      "Trust: supporters need to see that a charity is registered before they give.",
+      "Distance: donors in England cannot visit the site to see progress for themselves.",
+      "Participation: not everyone can donate, so other ways to help need to be just as visible.",
+    ],
+    architectureFeatures: [
+      {
+        title: "Construction Day Counter",
+        description:
+          "Shows the number of days since building began, giving returning visitors a visible sense of progress.",
+      },
+      {
+        title: "Warm Editorial Design",
+        description:
+          "Serif headlines, an earthy palette, and arched photography that give the project dignity without a template feel.",
+      },
+      {
+        title: "Clear Paths to Support",
+        description:
+          "Prayer, giving, fundraising, volunteering, sponsorship, and corporate partnership presented as distinct options.",
+      },
+    ],
+    testimonial: {
+      quote: "",
+      author: "",
+      authorTitle: "",
+    },
+    featured: true,
+  },
 ];
 
