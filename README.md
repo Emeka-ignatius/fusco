@@ -1,4 +1,4 @@
-# FUSCO Portfolio
+# FUSCO Portfolio 
 
 A modern, dark-themed portfolio website for **Ignatius Emeka Joshua (FUSCO)** — a Senior Software Engineer specializing in distributed systems, modern cloud architecture, and high-performance frontend interfaces.
 
